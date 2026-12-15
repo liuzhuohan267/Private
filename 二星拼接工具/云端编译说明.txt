@@ -1,0 +1,18 @@
+二星拼接工具：Windows 云端编译说明
+
+本包已包含 GitHub Actions 自动编译配置。编译在 GitHub 的 Windows 云端运行；自己的电脑无需安装 Python。
+
+操作步骤：
+1. 登录或注册 GitHub（https://github.com）。
+2. 新建一个仓库（Repository），名称可填 erxing-tool。建议设为 Private（私有）。
+3. 将本压缩包解压，把解压后的全部文件和 .github 文件夹上传到仓库根目录。注意：.github 是隐藏目录，必须一并上传，并保持 .github/workflows/build-windows-exe.yml 这个路径。
+4. 上传完成后，打开仓库的 Actions 页面，选择 “Build Windows EXE”。
+5. 如果页面显示工作流尚未运行，点击 “Run workflow”，再点击绿色的 “Run workflow” 确认。
+6. 等待任务完成（绿色勾号）。点开本次运行记录，在页面下方 Artifacts 区域下载 “二星拼接工具-Windows-x64”。
+7. 解压下载的文件，即可得到“二星拼接工具.exe”，在 Windows 电脑上双击运行。
+
+说明：
+- 最终使用 EXE 的电脑不需要安装 Python。
+- 编译由 GitHub 提供的 Windows 云端执行器完成。
+- 本包提供自动编译配置，不代表 EXE 已经在此环境编译或测试。
+- 首次运行时，Windows 可能显示 SmartScreen 提示；只在确认文件来自你自己的仓库构建产物后再决定是否运行。
